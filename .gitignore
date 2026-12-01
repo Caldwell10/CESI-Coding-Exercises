@@ -8,3 +8,6 @@ task_intervals_instances/
 __pycache__
 
 CVRP-Project/Project Modeling Deliverable.ipynb
+
+*.html
+housing_data
