@@ -11,3 +11,15 @@ CVRP-Project/Project Modeling Deliverable.ipynb
 
 *.html
 housing_data
+*.tgz
+
+# HumanForYou project: keep data and trained models out of the public repo
+AI/HumanForYou/project-data/
+AI/HumanForYou/models/
+*.joblib
+*.zip
+.streamlit/secrets.toml
+
+# Large workshop notebooks (over 50 MB with outputs)
+AI/WS_Exploratory_Data_Analysis_Etudiant.ipynb
+AI/EN_-_WS_Regression.ipynb

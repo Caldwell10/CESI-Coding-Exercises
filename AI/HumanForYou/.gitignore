@@ -1,0 +1,4 @@
+# Keep the data and the trained models out of Git
+project-data/
+models/
+*.joblib
